@@ -102,7 +102,7 @@ two models.
 | `precision` | `'single'` | arithmetic of the kernel, `'single'` or `'double'` |
 | `pool` | `'event'` | per-event errors averaged equally, or by frames |
 | `workers` | `0` | processes over candidates; `0` runs in this process |
-| `threads` | `8` | OpenMP team of every CPU kernel, `1` for a serial processor path |
+| `threads` | `8` | OpenMP team of every CPU kernel, when the device path is off, the OpenMP team over events of the CPU kernels |
 | `block` | `[]` | events per call, `[]` meaning the whole set |
 | `vectorized` | `true` | one call carries the generation |
 | `resident` | `true` | the event set stays on the unit between calls |
